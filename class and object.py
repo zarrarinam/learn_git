@@ -59,3 +59,5 @@ print("My Skill",obj1.skill)
 print("Salary is:",obj1.salary)
 
 print('Hello world')
+
+print("hello agian")
